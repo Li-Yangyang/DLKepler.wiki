@@ -12,4 +12,4 @@ e.g. : A 20 ppm CDPP at 6.5 hours indicates that a 100 ppm-deep 6.5-hour transit
 *    Preprocessing:remove residual instrumental effects and non-transit astrophysical signatures; normalizes the baseline in each quarter; fills both intra- and inter-quarter gaps; stitches the quarterly light curves together into one single flux time series.  
 *    Remove Outliers and Astrophysical Transients: 72-hour interval polynomial fitting set by AIC; 10
 median absolute deviations (MAD) removal.  
-*    Identify and Remove Phase-Shifting Harmonics:
+*    Identify and Remove Phase-Shifting Harmonics: Autocorrelation-based short data gap fill to remove transit/eclipse cadence; 
