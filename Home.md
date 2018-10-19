@@ -16,10 +16,12 @@ median absolute deviations (MAD) removal.
 *   Edge Detrending of Contiguous Blocks of Flight Data: Fitting formula: ![equation](http://latex.codecogs.com/gif.latex?y%20%3D%20P%20_%7B1%7De%5E%7B-x/P_%7B2%7D%7D&plus;P_%7B3%7Dx%20&plus;P_%7B4%7D&plus;P_%7B5%7De%5E%7B%28x-1%29/P_%7B6%7D%7D)
     * normalization
     * long gap filling: not quite understand...(Handbook P247)
-4.   **Generate Single Event Statistics(SES) and CDPP**
-
-1)  Tool--wavelet matched filter
-* Our difficulty: how to handle non-white noise
+4.   **Generate Single Event Statistics(SES) and CDPP**  
+a.  Tool--wavelet matched filter
+*  Our difficulty: how to handle non-white noise
 *  Pre-whitening filter: to processes a time series (or some other data sequence) to make it behave statistically like white noise. Here, Daubechies'12-tap wavelets filter.
-*  **Principle**:  "TPS constantly measures the “loudness” of the signal in each bandpass and then dials the gain for that channel so that the resulting noise power is approximately flat across the entire spectrum. Flattening the power spectrum transforms the detection problem for colored noise into a simple one for white Gaussian noise (WGN) (also distorts transit waveforms in the flux time series).  TPS correlates the trial transit pulse with the input flux time series in the whitened domain, accounting for the distortion resulting from the pre-whitening process."  
-W{x(n)} = {x1(n), x2(n),...,xM(n)}, where xi(n) = hi(n)*x(n), hi is impulse response in each filter, hi = Hi(w){x(n)}(a wavelet transform).
+*  **Principle**:  
+   * "TPS constantly measures the “loudness” of the signal in each bandpass and then dials the gain for that channel so that the resulting noise power is approximately flat across the entire spectrum. Flattening the power spectrum transforms the detection problem for colored noise into a simple one for white Gaussian noise (WGN) (also distorts transit waveforms in the flux time series).  TPS correlates the trial transit pulse with the input flux time series in the whitened domain, accounting for the distortion resulting from the pre-whitening process."  
+W{x(n)} = {x1(n), x2(n),...,xM(n)}, where xi(n) = hi(n)*x(n), hi is impulse response in each filter, hi = Hi(w){x(n)}(a wavelet transform).  
+   ![TPSflowchart](https://github.com/Li-Yangyang/Markdown-Resources/blob/master/DLKepler/TPSflow.png)
+   *  Estimate noise in each bandpass 
