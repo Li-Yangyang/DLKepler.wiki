@@ -27,5 +27,6 @@ W{x(n)} = {x1(n), x2(n),...,xM(n)}, where xi(n) = hi(n)*x(n), hi is impulse resp
    *  Estimate noise in each bandpass: 7*duration moving variance analysis window:
 ![bandpassnoise](https://github.com/Li-Yangyang/Markdown-Resources/blob/master/DLKepler/bandpassnoiseest.png)  
 And the detection statistics(which is our noise term?) is:  
+![ccfdetection](https://github.com/Li-Yangyang/Markdown-Resources/blob/master/DLKepler/ccfdata.png)
 ![ses(noise)](https://github.com/Li-Yangyang/Markdown-Resources/blob/master/DLKepler/ses.png)  
 If  the  data  were  WGN  then  the result could be obtained by simply convolving the transit pulse with the flux time series. Thus, (D(n))^0.5 is is the expected SNR of the reference transit in the data as a function of time.(Just compare with the definition of snr?)
