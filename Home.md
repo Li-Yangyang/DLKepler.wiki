@@ -18,7 +18,7 @@ median absolute deviations (MAD) removal.
     * long gap filling: not quite understand...(Handbook P247)
 4.   **Generate Single Event Statistics(SES) and CDPP**  
 a.  Tool--wavelet matched filter
-*  Our difficulty: how to handle non-white noise
+*  Our difficulty: how to handle with non-white noise
 *  Pre-whitening filter: to processes a time series (or some other data sequence) to make it behave statistically like white noise. Here, Daubechies'12-tap wavelets filter.
 *  **Principle**:  
    * "TPS constantly measures the “loudness” of the signal in each bandpass and then dials the gain for that channel so that the resulting noise power is approximately flat across the entire spectrum. Flattening the power spectrum transforms the detection problem for colored noise into a simple one for white Gaussian noise (WGN) (also distorts transit waveforms in the flux time series).  TPS correlates the trial transit pulse with the input flux time series in the whitened domain, accounting for the distortion resulting from the pre-whitening process."  
