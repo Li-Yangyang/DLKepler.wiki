@@ -2,7 +2,7 @@ Welcome to the DLKepler wiki!
 # TPS(Transit Planet Search)
 1.  **What TPS Do**  
 *   Characterize noise level
-*   Searches for periodic transit pulse sequences: traditional algorithm: content with outliers, highly variable stars such as flare stars and giant stars, radiation-induced transients, and instrumental effects such as rolling bands 
+*   Searches for periodic transit pulse sequences: traditional algorithm: **content with outliers, highly variable stars such as flare stars and giant stars, radiation-induced transients, and instrumental effects such as rolling bands** 
 
 2.  **CDPP**(VIP concept)  
 Definition: The inverse signal-to-noise ratio (SNR) of a 1 ppm-deep transit of a given duration (Jenkins et al., 2010b; Christiansen et al., 2012)
