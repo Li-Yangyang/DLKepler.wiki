@@ -11,8 +11,8 @@ e.g. : A 20 ppm CDPP at 6.5 hours indicates that a 100 ppm-deep 6.5-hour transit
 3.   Procedure
 *    Preprocessing:remove residual instrumental effects and non-transit astrophysical signatures; normalizes the baseline in each quarter; fills both intra- and inter-quarter gaps; stitches the quarterly light curves together into one single flux time series.  
 *    Remove Outliers and Astrophysical Transients: 
-**   72-hour interval polynomial fitting, the order of polynomial is set by AIC; 
-**   10　median absolute deviations (MAD) removal.  
+     * 72-hour interval polynomial fitting, the order of polynomial is set by AIC; 
+     * 10　median absolute deviations (MAD) removal.  
 
 *    Identify and Remove Phase-Shifting Harmonics: Autocorrelation-based short data gap fill to remove transit/eclipse cadence; Extend(over sample?) to 2-power time series--> Hanning window periodogram (background power spectral density);  median filter isolate peaks and mean filter smooth; this background PSD estimate is divided point-wise into the periodogram; fit time-domain series to remove trend.
 *   Edge Detrending of Contiguous Blocks of Flight Data: Fitting formula: ![equation](http://latex.codecogs.com/gif.latex?y%20%3D%20P%20_%7B1%7De%5E%7B-x/P_%7B2%7D%7D&plus;P_%7B3%7Dx%20&plus;P_%7B4%7D&plus;P_%7B5%7De%5E%7B%28x-1%29/P_%7B6%7D%7D)
